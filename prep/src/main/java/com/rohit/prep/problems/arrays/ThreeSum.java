@@ -65,7 +65,7 @@ public class ThreeSum {
 
     public static void main(String[] args) {
         ThreeSum ts = new ThreeSum();
-        int[] nums = {-1, 0, 1, 2, -1, -4};
+        int[] nums = {0,0,0};
         List<List<Integer>> result = ts.threeSum1(nums);
         System.out.println("Triplets: " + result); // Output: Triplets: [[-1, -1, 2], [-1, 0, 1]]
     }

@@ -26,4 +26,27 @@ public class TwoSum {
         int[] result = ts.twoSum(nums, target);
         System.out.println("Indices: " + result[0] + ", " + result[1]); // Output: Indices: 0, 1
     }
+
+//    Given an array of integers numbers that is sorted in non-decreasing order.
+//    Return the indices (1-indexed) of two numbers, [index1, index2],
+//    such that they add up to a given target number target and index1 < index2.
+//    Note that index1 and index2 cannot be equal, therefore you may not use the same element twice.
+    public int[] twoSum1(int[] numbers, int target) {
+
+        int left = 0;
+        int right = numbers.length-1;
+
+        while(left<right){
+            int sum = numbers[left]+numbers[right];
+            if(sum < target) {
+                left++;
+            } else if(sum > target){
+                right--;
+            } else {
+                return new int[]{left + 1, right + 1};
+            }
+        }
+        return new int[0];
+    }
+
 }
