@@ -39,7 +39,14 @@ public class FourSum {
             }
         }
         return result;
+    }
 
+    public static void main(String[] args) {
+        FourSum fs = new FourSum();
+        int[] nums = {1, 0, -1, 0, -2, 2};
+        int target = 0;
+        List<List<Integer>> result = fs.fourSum(nums, target);
+        System.out.println("Quadruplets: " + result); // Output: Quadruplets: [[-2, -1, 1, 2], [-2, 0, 0, 2], [-1, 0, 0, 1]]
     }
 
 }
