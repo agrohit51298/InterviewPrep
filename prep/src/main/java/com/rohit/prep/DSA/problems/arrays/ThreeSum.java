@@ -1,4 +1,4 @@
-package com.rohit.prep.problems.arrays;
+package com.rohit.prep.DSA.problems.arrays;
 
 import java.util.*;
 

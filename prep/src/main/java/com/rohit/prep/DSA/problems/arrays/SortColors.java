@@ -1,7 +1,4 @@
-package com.rohit.prep.problems.arrays;
-
-import java.util.ArrayList;
-import java.util.List;
+package com.rohit.prep.DSA.problems.arrays;
 
 public class SortColors {
 
